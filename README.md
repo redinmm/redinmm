@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi there, I'm [Your Name/Nick]!
+# Hi there, I'm redinmm!
 
 ### InfoSec Enthusiast | Homelab Engineer | CTF Player
 
